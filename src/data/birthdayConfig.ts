@@ -7,9 +7,9 @@ export const birthdayConfig = {
   },
   letter: `Hai, Haula Julia.
 
-Selamat ulang tahun untuk seseorang yang sangat istimewa. Semoga di umur yang baru ini, setiap langkahmu selalu dipenuhi kebahagiaan, kesehatan, dan hal-hal baik yang kamu harapkan.
+Selamat ulang tahun untuk sayang. Semoga di umur yang baru ini, kedepan nya selalu dipenuhi kebahagiaan, kesehatan, dan hal-hal baik yang kamu harapkan.
 
-Terima kasih sudah menjadi pribadi yang begitu berharga. Semoga senyummu selalu terjaga, semua impianmu perlahan menjadi nyata, dan setiap hari yang kamu jalani membawa cerita indah yang baru.
+Terima kasih sudah menjadi pribadi yang begitu baik. Semoga senyum kamu selalu terjaga, semua impian kamu perlahan menjadi nyata, dan setiap hari yang kamu jalani membawa cerita indah yang baru.
 
 Jangan pernah berhenti menjadi Haula Julia yang baik, kuat, dan luar biasa.
 

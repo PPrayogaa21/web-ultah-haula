@@ -22,10 +22,22 @@ export default function MusicController({ playMusic }: MusicControllerProps) {
       if (playPromise !== undefined) {
         playPromise
           .then(() => setIsPlaying(true))
-          .catch((err) => console.log("Audio play failed:", err));
+          .catch((err) => {
+            console.log("Audio play failed (autoplay blocked):", err);
+            // Tambahkan event listener untuk memutar lagu setelah interaksi pertama pengguna
+            const onInteract = () => {
+              audioRef.current?.play()
+                .then(() => setIsPlaying(true))
+                .catch(() => {});
+              window.removeEventListener("click", onInteract);
+              window.removeEventListener("touchstart", onInteract);
+            };
+            window.addEventListener("click", onInteract);
+            window.addEventListener("touchstart", onInteract);
+          });
       }
     }
-  }, [playMusic]);
+  }, [playMusic, isPlaying]);
 
   const toggleMusic = () => {
     if (!audioRef.current) return;

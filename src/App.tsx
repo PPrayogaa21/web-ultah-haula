@@ -29,7 +29,7 @@ type Stage =
 
 export default function App() {
   const [stage, setStage] = useState<Stage>("loading");
-  const [playMusic, setPlayMusic] = useState(false);
+  const [playMusic, setPlayMusic] = useState(true);
 
   // Prevent fast clicking/scrolling
   const [isTransitioning, setIsTransitioning] = useState(false);
